@@ -15,7 +15,7 @@
  */
 
 using IdentityServer4.Core.Models;
-using System.Collections.Generic;
+using Microsoft.AspNet.Http;
 using System.Threading.Tasks;
 
 namespace IdentityServer4.Core.Services
@@ -30,6 +30,6 @@ namespace IdentityServer4.Core.Services
         /// </summary>
         /// <param name="environment">The environment.</param>
         /// <returns>A parsed secret</returns>
-        Task<ParsedSecret> ParseAsync(IDictionary<string, object> environment);
+        Task<ParsedSecret> ParseAsync(HttpContext context);
     }
 }
