@@ -47,22 +47,12 @@ namespace IdentityServer4.Core.ViewModels
         /// </value>
         public string RequestId { get; set; }
 
+        /// <summary>
+        /// Information about the client where a user is allowed to navigate after the error page is displayed.
+        /// </summary>
+        /// <value>
+        /// The return information.
+        /// </value>
         public ClientReturnInfo ReturnInfo { get; set; }
-    }
-
-    public class ClientReturnInfo
-    {
-        public string ClientId { get; set; }
-        public string ClientName { get; set; }
-        public string Uri { get; set; }
-        public string PostBody { get; set; }
-
-        public bool IsPost
-        {
-            get
-            {
-                return PostBody != null;
-            }
-        }
     }
 }
