@@ -15,6 +15,6 @@ namespace IdentityServer4.Models
         public string Password { get; set; }
         public ValidatedTokenRequest Request { get; set; }
 
-        public GrantValidationResult Result { get; set; } = new GrantValidationResult(OidcConstants.TokenErrors.InvalidGrant);
+        public GrantValidationResult Result { get; set; } = new GrantValidationResult(TokenErrors.InvalidGrant);
     }
 }
