@@ -17,12 +17,5 @@ namespace IdentityServer4.Validation
         /// <returns>The validation result</returns>
         // postpone
         Task<AuthorizeRequestValidationResult> ValidateAuthorizeRequestAsync(ValidatedAuthorizeRequest request);
-
-        /// <summary>
-        /// Custom validation logic for the token request.
-        /// </summary>
-        /// <param name="request">The validated request.</param>
-        /// <returns>The validation result</returns>
-        Task<TokenRequestValidationResult> ValidateTokenRequestAsync(TokenRequestValidationResult validationResult);
     }
 }
